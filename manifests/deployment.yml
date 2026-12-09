@@ -1,19 +1,19 @@
 apiVersion : apps/v1
 kind: Deployment
 metadata:
-  name: reyazshaikazuredevopsproject 
+  name: atchuthazuredevopsproject 
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: reyazshaikazuredevopsproject
+      app: atchuthazuredevopsproject
   template:
     metadata:
       labels:
-        app: reyazshaikazuredevopsproject 
+        app: atchuthazuredevopsproject 
     spec:
       containers:
-        - name: reyazshaikazuredevopsproject 
-          image: reyadevopsacr.azurecr.io/reyazshaikazuredevopsproject
+        - name:atchuthazuredevopsproject 
+          image: atchuthacr.azurecr.io/reyazshaikazuredevopsproject
           ports:
           - containerPort: 80
