@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: demo
-        image: atchuthacr.azurecr.io/demo-app:latest
+        image: vamshiacr.azurecr.io/demo-app:latest
         ports:
         - containerPort: 80
 ---
